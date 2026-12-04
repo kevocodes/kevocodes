@@ -23,8 +23,8 @@ CI/CD pipelines, RAG that actually retrieves the right thing, and turning a mess
 #### Tools I reach for
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,python,react,nextjs,nestjs,fastapi,spring,postgres,docker,githubactions&theme=dark">
-  <img alt="TypeScript, Python, React, Next.js, NestJS, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=ts,python,react,nextjs,nestjs,fastapi,spring,postgres,docker,githubactions&theme=light">
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=dark">
+  <img alt="TypeScript, Python, React, Next.js, NestJS, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=light">
 </picture>
 
 #### Say hi
