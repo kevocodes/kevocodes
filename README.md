@@ -7,8 +7,6 @@
 
 I build software products end to end: frontend, backend, infrastructure and AI. What I enjoy most is taking a messy problem, turning it into something that holds up in production, and explaining what I learned along the way.
 
-My last talk was about why no change should reach production without going through controls.
-
 #### Right now
 
 <img src="assets/px.svg" width="10" alt=""> &nbsp;Shipping full stack apps with TypeScript and Python<br>
