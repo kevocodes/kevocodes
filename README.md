@@ -20,7 +20,16 @@ When something finally clicks, I like explaining it to others. My last talk was 
 
 CI/CD pipelines, RAG that actually retrieves the right thing, and turning a messy business process into software.
 
-#### Tools I reach for
+#### AI toolkit
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.png">
+  <img alt="Claude Code, LangGraph, MCP, Langfuse, vLLM, Ollama, Gentle AI, Orca" src="assets/toolkit-light.png" width="660">
+</picture>
+
+My coding agents run in [Orca](https://github.com/stablyai/orca), set up with [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai).
+
+#### Stack
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=dark">
