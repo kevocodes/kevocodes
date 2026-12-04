@@ -7,7 +7,7 @@
 
 I build software products end to end: frontend, backend, infrastructure and AI. What I enjoy most is taking a messy problem, turning it into something that holds up in production, and explaining what I learned along the way.
 
-Frameworks come and go, and AI now writes a good part of the code. What lasts is understanding the concepts, knowing what holds up in production and what doesn't, and having the judgment to design solutions that stay robust. That is where I put my effort.
+AI doesn't replace engineering; it makes it more demanding. Frameworks come and go. What lasts is understanding the concepts, knowing what holds up in production, and having the judgment to design solutions that stay robust.
 
 #### What I work on
 
