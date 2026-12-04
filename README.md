@@ -3,7 +3,7 @@
   <img alt="kevocodes" src="assets/banner-light.png">
 </picture>
 
-### Hi, I'm Kevin <img src="assets/px.svg" width="14" alt="">
+### Hi, I'm Kevin Escobar <img src="assets/px.svg" width="14" alt="">
 
 I build software products end to end: frontend, backend, infrastructure and AI. What I enjoy most is taking a messy problem, turning it into something that holds up in production, and explaining what I learned along the way.
 
