@@ -7,18 +7,21 @@
 
 I build software products end to end: frontend, backend, infrastructure and AI. What I enjoy most is taking a messy problem, turning it into something that holds up in production, and explaining what I learned along the way.
 
-#### Right now
+Frameworks come and go, and AI now writes a good part of the code. What lasts is understanding the concepts, knowing what holds up in production and what doesn't, and having the judgment to design solutions that stay robust. That is where I put my effort.
 
-<img src="assets/px.svg" width="10" alt=""> &nbsp;Shipping full stack apps with TypeScript and Python<br>
-<img src="assets/px.svg" width="10" alt=""> &nbsp;Building AI agents with LangGraph and MCP<br>
-<img src="assets/px.svg" width="10" alt=""> &nbsp;Evaluating LLMs and tracing them with Langfuse<br>
-<img src="assets/px.svg" width="10" alt=""> &nbsp;Serving open models with vLLM
+#### What I work on
 
-#### Ask me about
+<img src="assets/px.svg" width="10" alt=""> &nbsp;<b>Product and frontend:</b> interfaces that are fast, accessible and easy to change<br>
+<img src="assets/px.svg" width="10" alt=""> &nbsp;<b>Backend and APIs:</b> clear domain boundaries, solid data models and APIs that hold up<br>
+<img src="assets/px.svg" width="10" alt=""> &nbsp;<b>Infrastructure:</b> automated delivery, CI/CD and deploys you can trust<br>
+<img src="assets/px.svg" width="10" alt=""> &nbsp;<b>AI:</b> agents, RAG and evaluation, built and measured like any other production system
 
-CI/CD pipelines, RAG that actually retrieves the right thing, and turning a messy business process into software.
+#### Tools I use today
 
-#### AI toolkit
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=dark">
+  <img alt="TypeScript, Python, React, Next.js, NestJS, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=light">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/toolkit-dark.png">
@@ -26,13 +29,6 @@ CI/CD pipelines, RAG that actually retrieves the right thing, and turning a mess
 </picture>
 
 My coding agents run in [Orca](https://github.com/stablyai/orca), set up with [Gentle AI](https://github.com/Gentleman-Programming/gentle-ai).
-
-#### Stack
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=dark">
-  <img alt="TypeScript, Python, React, Next.js, NestJS, FastAPI, Spring Boot, PostgreSQL, Docker, GitHub Actions" src="https://skillicons.dev/icons?i=ts%2Cpython%2Creact%2Cnextjs%2Cnestjs%2Cfastapi%2Cspring%2Cpostgres%2Cdocker%2Cgithubactions&theme=light">
-</picture>
 
 #### Say hi
 
